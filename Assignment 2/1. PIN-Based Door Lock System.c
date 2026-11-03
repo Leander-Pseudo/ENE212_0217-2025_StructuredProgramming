@@ -21,11 +21,11 @@ int main() {
 
         // If-else statements providing feedback based on PIN length
         if (pin_len < 4) {
-            printf("Feedback: PIN is too short.\n");
-        } else if (pin_len > 6) {
-            printf("Feedback: PIN is too long.\n");
+            printf("PIN is too short.\n");
+        } else if (pin_len > 4) {
+            printf("PIN is too long.\n");
         } else {
-            printf("Feedback: PIN is exactly four digits.\n");
+            printf("Kindly wait as pin is verified.\n");
         }
 
         // Check if PIN matches
